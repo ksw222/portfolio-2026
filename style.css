@@ -359,3 +359,20 @@ html:has(body.studio){scroll-behavior:auto}
 .studio{--review:0px}
 html:has(body.studio){scroll-padding-top:16px}
 @media(max-width:760px){html:has(body.studio){scroll-padding-top:105px}}
+/* Career content — retain the approved Hybrid Gallery visual system. */
+.visual-propensity{background:#e5eaf3}.visual-household{background:#eee8dc}.visual-layout{background:#e8eef0}.visual-voice{background:#e9e6ef}
+.visual-propensity .pipeline>div,.visual-voice .pipeline>div{border-color:#dce0e7}
+.visual-propensity .pipeline i,.visual-voice .pipeline i{background:#73849d}
+.search-demo{margin:0 0 8px;border:1px solid #dbe2e6;border-radius:3px;padding:7px;font-size:10px;color:#6d767f;background:#f8fafb}
+.about-column{min-width:0;display:flex;flex-direction:column;gap:30px}
+.about-section{border-top:1px solid var(--line);padding-top:16px}
+.about-section:first-child{border-top:0;padding-top:0}
+.studio-about .about-section h3{margin:0 0 10px}
+.about-section h4{margin:0;color:var(--ink);font-size:14px;font-weight:600}
+.about-section p{color:var(--secondary);font-size:14px;line-height:1.65;margin:0 0 13px}
+.about-section p strong,.about-section p span,.about-section p small{display:block}
+.about-section p strong{color:var(--ink);font-weight:600}
+.about-section p small{color:var(--muted);font-size:12px}
+.studio-about .skills p,.studio-about .education p{font-size:14px;line-height:1.65}
+.detail-role{display:flex;gap:12px;align-items:baseline;margin:-8px 0 18px;font-size:13px;color:var(--secondary)}
+.detail-role b{color:var(--ink);font-size:12px}
